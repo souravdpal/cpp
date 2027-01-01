@@ -48,17 +48,6 @@ mkdir -p outputs
 g++ -std=c++20 -O2 -Wall -Wextra -Wpedantic input.cpp -o outputs/input
 ./outputs/input
 ```
-
-## DSA Entry Format
-
-When adding a solution under `DSA/`, keep a short header comment:
-
-```cpp
-// Problem: <name / platform>
-// Approach: <key invariant or technique>
-// Time: O(...) | Space: O(...)
-```
-
 ## Notes
 
 - Compiled binaries in `outputs/` stay out of git via `.gitignore`.
