@@ -14,7 +14,7 @@ int main(){
   // 
 
   double avg = static_cast<double>(x) /y *100;
-  std::cout<<avg<<std::endl; //returns 20
+  std::cout<<avg<<std::endl; //returns 20  
 
   //we can use c style (datatype)var  but we should use static_cast so any stale memory or bug dont considers and crash code 
 
